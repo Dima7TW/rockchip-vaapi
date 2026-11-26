@@ -13,8 +13,7 @@ Rules-Requires-Root: no
 Package: rockchip-vaapi
 Architecture: arm64
 Depends: ${shlibs:Depends}, ${misc:Depends},
-         libva2,
-         librockchip-mpp1
+         libva2
 Description: VA-API driver for Rockchip RK3588 via MPP
  Hardware video acceleration driver that bridges the VA-API (libva)
  interface to Rockchip MPP (librockchip-mpp1) for the RK3588/RK3576 SoC.
